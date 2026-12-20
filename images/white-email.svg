@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+	<title>email</title>
+	<defs>
+		<image  width="32" height="32" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAAXNSR0IB2cksfwAAALFQTFRF////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////novtRQAAADt0Uk5TABzq//ITTzf+PDb98D01PzT8QDP7QTJDMfpE+WMw+LwusS0s57CsR6+bba2c5J7xq5/3qaG7on63l/TqlqQhAAABX0lEQVR4nM3T61MBURjH8d9jkYwuVKh0QYTk0oX6/19UJBK5FLqoUKnUqBSnXdMYdtf0tufV2fl+dnf2zFnCH0P/AhA/QyLjh1Rf6vbQ27mWihTK1gh9yWYV+1R/Ewf1u5Y+ZLqGNUdbIN07tK/jbanQcI2xJkZJyQDdyyQ1RH2cPU+88R/RBZioT9HTQNezR8MLegCGe2OnX+gVtZk6+gCmq2aq9bqRVUwPGAAw3Zq5ym83tytzVYgAZssLdNNdzbNryx0kwHKJ5Y4g5hUXWCpLwGIJtqKdSrCygq0I65UI2M7gLKzkYEEZq+f2PBzFAeDIwp0HVk/5tScHODNwnfUBVxrejHDteYNOQHCnsJbtAf6JvrRoq9eS/DsF4E9hPYFgEuLxxRE4gZc2jgMxbMUlHQgeYjPhJ24jilBMpgObEWwfUfgAO1HZDmzvI8yf191IOCLbQwehvX/yZ/0xP/hJegLFdtRfAAAAAElFTkSuQmCC"/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>
